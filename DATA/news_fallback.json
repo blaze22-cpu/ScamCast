@@ -1,0 +1,26 @@
+[
+  {
+    "title": "[Sample] Rising UPI & QR Code Scams Target Digital Payment Users Across India",
+    "link": "https://cybercrime.gov.in/",
+    "source": "ScamCast Fallback",
+    "published_date": "2026-12-01T10:00:00+05:30",
+    "summary": "Sample fallback alert: Fraudsters continue to use fake payment requests and screen-sharing apps to trick UPI users into authorizing transfers.",
+    "category": ["UPI Scams", "Phishing"]
+  },
+  {
+    "title": "[Sample] Ransomware Operators Target Healthcare and Municipal Networks",
+    "link": "https://www.cert-in.org.in/",
+    "source": "ScamCast Fallback",
+    "published_date": "2026-11-28T09:30:00+00:00",
+    "summary": "Sample fallback alert: Security advisories highlight the importance of offline backups and timely patching against ransomware.",
+    "category": ["Ransomware", "Government Advisory"]
+  },
+  {
+    "title": "[Sample] Major Data Breach Exposes Customer Credentials via Phishing Campaign",
+    "link": "https://www.cert-in.org.in/",
+    "source": "ScamCast Fallback",
+    "published_date": "2026-11-25T14:15:00+00:00",
+    "summary": "Sample fallback alert: Attackers used credential-harvesting phishing emails to compromise corporate accounts and exfiltrate user data.",
+    "category": ["Data Breach", "Phishing"]
+  }
+]

@@ -1,0 +1,50 @@
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw source datasets and archives
+data sets/
+pdf of data sets/
+DATA/22359- Dataful/
+DATA/processed/
+DATA/*.xlsx
+DATA/*.xls
+
+# Superseded dataset
+DATA/MAIN DATASET/harmonized_cybercrime_totals.csv
+
+# Intermediate reports
+reports/
+
+# Unused asset
+/logo icon img.png
+
+# Generated output - retain only runtime files
+output/*
+!output/forecasts.json
+!output/best_model_by_location.csv
+!output/subcategories/
+output/subcategories/*
+!output/subcategories/subcategory_forecasts.csv
+!output/subcategories/subcategory_model_metrics.csv
+
+# Unnecessary output files
+output/*.png
+output/*backtest_predictions.csv
+output/long_window_validation.json
+output/all_states_validation_yearly.csv

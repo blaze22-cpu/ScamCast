@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none">
+  <defs>
+    <linearGradient id="shieldBody" x1="8" y1="6" x2="44" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#1e293b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="10" y1="6" x2="42" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="trendLine" x1="16" y1="34" x2="36" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <filter id="purpleGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3.2" flood-color="#a855f7" flood-opacity="0.55"/>
+    </filter>
+    <filter id="cyanGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#38bdf8" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Shield Icon -->
+  <g filter="url(#purpleGlow)">
+    <path d="M26 7L42 13V26.5C42 36.2 35.2 44.1 26 47.5C16.8 44.1 10 36.2 10 26.5V13L26 7Z"
+          fill="url(#shieldBody)" stroke="url(#shieldStroke)" stroke-width="1.6"/>
+    <path d="M16.5 32.5L22.5 26.5L27 30L35.5 21.5"
+          stroke="url(#trendLine)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="35.5" cy="21.5" r="2.6" fill="#e879f9"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="58" y="36" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">
+    <tspan fill="#f8fafc">Scam</tspan><tspan fill="#38bdf8" filter="url(#cyanGlow)">Cast</tspan>
+  </text>
+</svg>

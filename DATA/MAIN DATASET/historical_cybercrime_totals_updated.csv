@@ -1,0 +1,804 @@
+year,state,reported_total,source
+2014,A & N Islands,13,ncrb_2014_15_stateut_xlsx
+2015,A & N Islands,6,ncrb_2014_15_stateut_xlsx
+2003,All India,471,dataful_csv
+2004,All India,347,dataful_csv
+2005,All India,481,dataful_csv
+2006,All India,453,dataful_csv
+2007,All India,556,dataful_csv
+2008,All India,464,dataful_csv
+2009,All India,696,dataful_csv
+2010,All India,1322,dataful_csv
+2011,All India,2213,dataful_csv
+2012,All India,3477,ncrb_2012_xls
+2013,All India,5693,dataful_csv
+2014,All India,9622,ncrb_2014_15_stateut_xlsx
+2015,All India,11592,ncrb_2014_15_stateut_xlsx
+2016,All India,12317,dataful_csv
+2017,All India,21796,dataful_csv
+2018,All India,27248,dataful_csv
+2019,All India,44546,dataful_csv
+2020,All India,50035,dataful_csv
+2021,All India,52974,dataful_csv
+2022,All India,65893,dataful_csv
+2023,All India,86420,dataful_csv
+2024,All India,101928,a12_2024_xlsx
+2003,Andaman and Nicobar Islands,16,dataful_csv
+2004,Andaman and Nicobar Islands,5,dataful_csv
+2005,Andaman and Nicobar Islands,0,dataful_csv
+2006,Andaman and Nicobar Islands,11,dataful_csv
+2007,Andaman and Nicobar Islands,11,dataful_csv
+2008,Andaman and Nicobar Islands,1,dataful_csv
+2009,Andaman and Nicobar Islands,0,dataful_csv
+2010,Andaman and Nicobar Islands,0,dataful_csv
+2011,Andaman and Nicobar Islands,0,dataful_csv
+2012,Andaman and Nicobar Islands,2,ncrb_2012_xls
+2013,Andaman and Nicobar Islands,18,dataful_csv
+2016,Andaman and Nicobar Islands,3,dataful_csv
+2017,Andaman and Nicobar Islands,3,dataful_csv
+2018,Andaman and Nicobar Islands,7,dataful_csv
+2019,Andaman and Nicobar Islands,2,dataful_csv
+2020,Andaman and Nicobar Islands,5,dataful_csv
+2021,Andaman and Nicobar Islands,8,dataful_csv
+2022,Andaman and Nicobar Islands,28,dataful_csv
+2023,Andaman and Nicobar Islands,47,dataful_csv
+2024,Andaman and Nicobar Islands,28,a12_2024_xlsx
+2003,Andhra Pradesh,221,dataful_csv
+2004,Andhra Pradesh,101,dataful_csv
+2005,Andhra Pradesh,82,dataful_csv
+2006,Andhra Pradesh,116,dataful_csv
+2007,Andhra Pradesh,69,dataful_csv
+2008,Andhra Pradesh,103,dataful_csv
+2009,Andhra Pradesh,38,dataful_csv
+2010,Andhra Pradesh,171,dataful_csv
+2011,Andhra Pradesh,372,dataful_csv
+2012,Andhra Pradesh,454,ncrb_2012_xls
+2013,Andhra Pradesh,651,dataful_csv
+2014,Andhra Pradesh,282,ncrb_2014_15_stateut_xlsx
+2015,Andhra Pradesh,536,ncrb_2014_15_stateut_xlsx
+2016,Andhra Pradesh,616,dataful_csv
+2017,Andhra Pradesh,931,dataful_csv
+2018,Andhra Pradesh,1207,dataful_csv
+2019,Andhra Pradesh,1886,dataful_csv
+2020,Andhra Pradesh,1899,dataful_csv
+2021,Andhra Pradesh,1875,dataful_csv
+2022,Andhra Pradesh,2341,dataful_csv
+2023,Andhra Pradesh,2341,dataful_csv
+2024,Andhra Pradesh,2528,a12_2024_xlsx
+2003,Arunachal Pradesh,0,dataful_csv
+2004,Arunachal Pradesh,0,dataful_csv
+2005,Arunachal Pradesh,0,dataful_csv
+2006,Arunachal Pradesh,0,dataful_csv
+2007,Arunachal Pradesh,0,dataful_csv
+2008,Arunachal Pradesh,0,dataful_csv
+2009,Arunachal Pradesh,1,dataful_csv
+2010,Arunachal Pradesh,3,dataful_csv
+2011,Arunachal Pradesh,14,dataful_csv
+2012,Arunachal Pradesh,12,ncrb_2012_xls
+2013,Arunachal Pradesh,10,dataful_csv
+2014,Arunachal Pradesh,18,ncrb_2014_15_stateut_xlsx
+2015,Arunachal Pradesh,6,ncrb_2014_15_stateut_xlsx
+2016,Arunachal Pradesh,4,dataful_csv
+2017,Arunachal Pradesh,1,dataful_csv
+2018,Arunachal Pradesh,7,dataful_csv
+2019,Arunachal Pradesh,8,dataful_csv
+2020,Arunachal Pradesh,30,dataful_csv
+2021,Arunachal Pradesh,47,dataful_csv
+2022,Arunachal Pradesh,14,dataful_csv
+2023,Arunachal Pradesh,24,dataful_csv
+2024,Arunachal Pradesh,78,a12_2024_xlsx
+2003,Assam,0,dataful_csv
+2004,Assam,0,dataful_csv
+2005,Assam,1,dataful_csv
+2006,Assam,1,dataful_csv
+2007,Assam,0,dataful_csv
+2008,Assam,2,dataful_csv
+2009,Assam,4,dataful_csv
+2010,Assam,18,dataful_csv
+2011,Assam,31,dataful_csv
+2012,Assam,28,ncrb_2012_xls
+2013,Assam,154,dataful_csv
+2014,Assam,379,ncrb_2014_15_stateut_xlsx
+2015,Assam,483,ncrb_2014_15_stateut_xlsx
+2016,Assam,696,dataful_csv
+2017,Assam,1120,dataful_csv
+2018,Assam,2022,dataful_csv
+2019,Assam,2231,dataful_csv
+2020,Assam,3530,dataful_csv
+2021,Assam,4846,dataful_csv
+2022,Assam,1733,dataful_csv
+2023,Assam,909,dataful_csv
+2024,Assam,408,a12_2024_xlsx
+2003,Bihar,0,dataful_csv
+2004,Bihar,0,dataful_csv
+2005,Bihar,0,dataful_csv
+2006,Bihar,0,dataful_csv
+2007,Bihar,0,dataful_csv
+2008,Bihar,0,dataful_csv
+2009,Bihar,0,dataful_csv
+2010,Bihar,2,dataful_csv
+2011,Bihar,38,dataful_csv
+2012,Bihar,30,ncrb_2012_xls
+2013,Bihar,139,dataful_csv
+2014,Bihar,114,ncrb_2014_15_stateut_xlsx
+2015,Bihar,242,ncrb_2014_15_stateut_xlsx
+2016,Bihar,309,dataful_csv
+2017,Bihar,433,dataful_csv
+2018,Bihar,374,dataful_csv
+2019,Bihar,1050,dataful_csv
+2020,Bihar,1512,dataful_csv
+2021,Bihar,1413,dataful_csv
+2022,Bihar,1621,dataful_csv
+2023,Bihar,4450,dataful_csv
+2024,Bihar,6380,a12_2024_xlsx
+2003,Chandigarh,0,dataful_csv
+2004,Chandigarh,1,dataful_csv
+2005,Chandigarh,2,dataful_csv
+2006,Chandigarh,2,dataful_csv
+2007,Chandigarh,1,dataful_csv
+2008,Chandigarh,9,dataful_csv
+2009,Chandigarh,4,dataful_csv
+2010,Chandigarh,3,dataful_csv
+2011,Chandigarh,10,dataful_csv
+2012,Chandigarh,33,ncrb_2012_xls
+2013,Chandigarh,11,dataful_csv
+2014,Chandigarh,55,ncrb_2014_15_stateut_xlsx
+2015,Chandigarh,77,ncrb_2014_15_stateut_xlsx
+2016,Chandigarh,26,dataful_csv
+2017,Chandigarh,32,dataful_csv
+2018,Chandigarh,30,dataful_csv
+2019,Chandigarh,23,dataful_csv
+2020,Chandigarh,17,dataful_csv
+2021,Chandigarh,15,dataful_csv
+2022,Chandigarh,27,dataful_csv
+2023,Chandigarh,23,dataful_csv
+2024,Chandigarh,116,a12_2024_xlsx
+2003,Chhattisgarh,0,dataful_csv
+2004,Chhattisgarh,0,dataful_csv
+2005,Chhattisgarh,46,dataful_csv
+2006,Chhattisgarh,30,dataful_csv
+2007,Chhattisgarh,57,dataful_csv
+2008,Chhattisgarh,20,dataful_csv
+2009,Chhattisgarh,50,dataful_csv
+2010,Chhattisgarh,50,dataful_csv
+2011,Chhattisgarh,78,dataful_csv
+2012,Chhattisgarh,59,ncrb_2012_xls
+2013,Chhattisgarh,101,dataful_csv
+2014,Chhattisgarh,123,ncrb_2014_15_stateut_xlsx
+2015,Chhattisgarh,103,ncrb_2014_15_stateut_xlsx
+2016,Chhattisgarh,90,dataful_csv
+2017,Chhattisgarh,171,dataful_csv
+2018,Chhattisgarh,139,dataful_csv
+2019,Chhattisgarh,175,dataful_csv
+2020,Chhattisgarh,297,dataful_csv
+2021,Chhattisgarh,352,dataful_csv
+2022,Chhattisgarh,439,dataful_csv
+2023,Chhattisgarh,473,dataful_csv
+2024,Chhattisgarh,660,a12_2024_xlsx
+2003,Dadra and Nagar Haveli,0,dataful_csv
+2004,Dadra and Nagar Haveli,0,dataful_csv
+2005,Dadra and Nagar Haveli,0,dataful_csv
+2006,Dadra and Nagar Haveli,0,dataful_csv
+2007,Dadra and Nagar Haveli,0,dataful_csv
+2008,Dadra and Nagar Haveli,0,dataful_csv
+2009,Dadra and Nagar Haveli,0,dataful_csv
+2010,Dadra and Nagar Haveli,0,dataful_csv
+2011,Dadra and Nagar Haveli,6,dataful_csv
+2012,Dadra and Nagar Haveli,0,ncrb_2012_xls
+2013,Dadra and Nagar Haveli,0,dataful_csv
+2014,Dadra and Nagar Haveli,3,ncrb_2014_15_stateut_xlsx
+2015,Dadra and Nagar Haveli,0,ncrb_2014_15_stateut_xlsx
+2016,Dadra and Nagar Haveli,1,dataful_csv
+2017,Dadra and Nagar Haveli,1,dataful_csv
+2018,Dadra and Nagar Haveli,0,dataful_csv
+2019,Dadra and Nagar Haveli,0,dataful_csv
+2020,Dadra and Nagar Haveli and Daman and Diu,3,dataful_csv
+2021,Dadra and Nagar Haveli and Daman and Diu,5,dataful_csv
+2022,Dadra and Nagar Haveli and Daman and Diu,5,dataful_csv
+2023,Dadra and Nagar Haveli and Daman and Diu,6,dataful_csv
+2024,Dadra and Nagar Haveli and Daman and Diu,5,a12_2024_xlsx
+2003,Daman and Diu,0,dataful_csv
+2004,Daman and Diu,0,dataful_csv
+2005,Daman and Diu,0,dataful_csv
+2006,Daman and Diu,0,dataful_csv
+2007,Daman and Diu,0,dataful_csv
+2008,Daman and Diu,0,dataful_csv
+2009,Daman and Diu,0,dataful_csv
+2010,Daman and Diu,0,dataful_csv
+2011,Daman and Diu,1,dataful_csv
+2012,Daman and Diu,0,ncrb_2012_xls
+2013,Daman and Diu,1,dataful_csv
+2014,Daman and Diu,1,ncrb_2014_15_stateut_xlsx
+2015,Daman and Diu,1,ncrb_2014_15_stateut_xlsx
+2016,Daman and Diu,0,dataful_csv
+2017,Daman and Diu,0,dataful_csv
+2018,Daman and Diu,0,dataful_csv
+2019,Daman and Diu,3,dataful_csv
+2003,Delhi,4,dataful_csv
+2004,Delhi,14,dataful_csv
+2005,Delhi,18,dataful_csv
+2006,Delhi,12,dataful_csv
+2007,Delhi,25,dataful_csv
+2008,Delhi,12,dataful_csv
+2009,Delhi,17,dataful_csv
+2010,Delhi,41,dataful_csv
+2011,Delhi,99,dataful_csv
+2012,Delhi,84,ncrb_2012_xls
+2013,Delhi,150,dataful_csv
+2016,Delhi,98,dataful_csv
+2017,Delhi,162,dataful_csv
+2018,Delhi,189,dataful_csv
+2019,Delhi,115,dataful_csv
+2020,Delhi,168,dataful_csv
+2021,Delhi,356,dataful_csv
+2022,Delhi,685,dataful_csv
+2023,Delhi,407,dataful_csv
+2024,Delhi,404,a12_2024_xlsx
+2014,Delhi UT,226,ncrb_2014_15_stateut_xlsx
+2015,Delhi UT,177,ncrb_2014_15_stateut_xlsx
+2003,Goa,2,dataful_csv
+2004,Goa,0,dataful_csv
+2005,Goa,0,dataful_csv
+2006,Goa,0,dataful_csv
+2007,Goa,4,dataful_csv
+2008,Goa,6,dataful_csv
+2009,Goa,12,dataful_csv
+2010,Goa,16,dataful_csv
+2011,Goa,18,dataful_csv
+2012,Goa,32,ncrb_2012_xls
+2013,Goa,58,dataful_csv
+2014,Goa,62,ncrb_2014_15_stateut_xlsx
+2015,Goa,17,ncrb_2014_15_stateut_xlsx
+2016,Goa,31,dataful_csv
+2017,Goa,13,dataful_csv
+2018,Goa,29,dataful_csv
+2019,Goa,15,dataful_csv
+2020,Goa,40,dataful_csv
+2021,Goa,36,dataful_csv
+2022,Goa,90,dataful_csv
+2023,Goa,86,dataful_csv
+2024,Goa,77,a12_2024_xlsx
+2003,Gujarat,34,dataful_csv
+2004,Gujarat,126,dataful_csv
+2005,Gujarat,155,dataful_csv
+2006,Gujarat,6,dataful_csv
+2007,Gujarat,3,dataful_csv
+2008,Gujarat,33,dataful_csv
+2009,Gujarat,36,dataful_csv
+2010,Gujarat,55,dataful_csv
+2011,Gujarat,67,dataful_csv
+2012,Gujarat,78,ncrb_2012_xls
+2013,Gujarat,77,dataful_csv
+2014,Gujarat,227,ncrb_2014_15_stateut_xlsx
+2015,Gujarat,242,ncrb_2014_15_stateut_xlsx
+2016,Gujarat,362,dataful_csv
+2017,Gujarat,458,dataful_csv
+2018,Gujarat,702,dataful_csv
+2019,Gujarat,784,dataful_csv
+2020,Gujarat,1283,dataful_csv
+2021,Gujarat,1536,dataful_csv
+2022,Gujarat,1417,dataful_csv
+2023,Gujarat,1995,dataful_csv
+2024,Gujarat,1592,a12_2024_xlsx
+2003,Haryana,1,dataful_csv
+2004,Haryana,0,dataful_csv
+2005,Haryana,9,dataful_csv
+2006,Haryana,2,dataful_csv
+2007,Haryana,1,dataful_csv
+2008,Haryana,0,dataful_csv
+2009,Haryana,0,dataful_csv
+2010,Haryana,1,dataful_csv
+2011,Haryana,45,dataful_csv
+2012,Haryana,182,ncrb_2012_xls
+2013,Haryana,323,dataful_csv
+2014,Haryana,151,ncrb_2014_15_stateut_xlsx
+2015,Haryana,224,ncrb_2014_15_stateut_xlsx
+2016,Haryana,401,dataful_csv
+2017,Haryana,504,dataful_csv
+2018,Haryana,418,dataful_csv
+2019,Haryana,564,dataful_csv
+2020,Haryana,656,dataful_csv
+2021,Haryana,622,dataful_csv
+2022,Haryana,681,dataful_csv
+2023,Haryana,751,dataful_csv
+2024,Haryana,1815,a12_2024_xlsx
+2003,Himachal Pradesh,87,dataful_csv
+2004,Himachal Pradesh,0,dataful_csv
+2005,Himachal Pradesh,0,dataful_csv
+2006,Himachal Pradesh,0,dataful_csv
+2007,Himachal Pradesh,0,dataful_csv
+2008,Himachal Pradesh,6,dataful_csv
+2009,Himachal Pradesh,6,dataful_csv
+2010,Himachal Pradesh,17,dataful_csv
+2011,Himachal Pradesh,12,dataful_csv
+2012,Himachal Pradesh,20,ncrb_2012_xls
+2013,Himachal Pradesh,28,dataful_csv
+2014,Himachal Pradesh,38,ncrb_2014_15_stateut_xlsx
+2015,Himachal Pradesh,50,ncrb_2014_15_stateut_xlsx
+2016,Himachal Pradesh,31,dataful_csv
+2017,Himachal Pradesh,56,dataful_csv
+2018,Himachal Pradesh,69,dataful_csv
+2019,Himachal Pradesh,76,dataful_csv
+2020,Himachal Pradesh,98,dataful_csv
+2021,Himachal Pradesh,70,dataful_csv
+2022,Himachal Pradesh,77,dataful_csv
+2023,Himachal Pradesh,127,dataful_csv
+2024,Himachal Pradesh,148,a12_2024_xlsx
+2003,Jammu and Kashmir,0,dataful_csv
+2004,Jammu and Kashmir,1,dataful_csv
+2005,Jammu and Kashmir,0,dataful_csv
+2006,Jammu and Kashmir,0,dataful_csv
+2007,Jammu and Kashmir,0,dataful_csv
+2008,Jammu and Kashmir,0,dataful_csv
+2009,Jammu and Kashmir,0,dataful_csv
+2010,Jammu and Kashmir,6,dataful_csv
+2011,Jammu and Kashmir,14,dataful_csv
+2012,Jammu and Kashmir,35,ncrb_2012_xls
+2013,Jammu and Kashmir,46,dataful_csv
+2014,Jammu and Kashmir,37,ncrb_2014_15_stateut_xlsx
+2015,Jammu and Kashmir,34,ncrb_2014_15_stateut_xlsx
+2016,Jammu and Kashmir,28,dataful_csv
+2017,Jammu and Kashmir,63,dataful_csv
+2018,Jammu and Kashmir,73,dataful_csv
+2019,Jammu and Kashmir,73,dataful_csv
+2020,Jammu and Kashmir,120,dataful_csv
+2021,Jammu and Kashmir,154,dataful_csv
+2022,Jammu and Kashmir,173,dataful_csv
+2023,Jammu and Kashmir,185,dataful_csv
+2024,Jammu and Kashmir,114,a12_2024_xlsx
+2003,Jharkhand,0,dataful_csv
+2004,Jharkhand,0,dataful_csv
+2005,Jharkhand,0,dataful_csv
+2006,Jharkhand,0,dataful_csv
+2007,Jharkhand,0,dataful_csv
+2008,Jharkhand,0,dataful_csv
+2009,Jharkhand,0,dataful_csv
+2010,Jharkhand,0,dataful_csv
+2011,Jharkhand,33,dataful_csv
+2012,Jharkhand,35,ncrb_2012_xls
+2013,Jharkhand,26,dataful_csv
+2014,Jharkhand,93,ncrb_2014_15_stateut_xlsx
+2015,Jharkhand,180,ncrb_2014_15_stateut_xlsx
+2016,Jharkhand,259,dataful_csv
+2017,Jharkhand,720,dataful_csv
+2018,Jharkhand,930,dataful_csv
+2019,Jharkhand,1095,dataful_csv
+2020,Jharkhand,1204,dataful_csv
+2021,Jharkhand,953,dataful_csv
+2022,Jharkhand,967,dataful_csv
+2023,Jharkhand,1079,dataful_csv
+2024,Jharkhand,1423,a12_2024_xlsx
+2003,Karnataka,8,dataful_csv
+2004,Karnataka,14,dataful_csv
+2005,Karnataka,38,dataful_csv
+2006,Karnataka,27,dataful_csv
+2007,Karnataka,41,dataful_csv
+2008,Karnataka,57,dataful_csv
+2009,Karnataka,97,dataful_csv
+2010,Karnataka,176,dataful_csv
+2011,Karnataka,160,dataful_csv
+2012,Karnataka,437,ncrb_2012_xls
+2013,Karnataka,533,dataful_csv
+2014,Karnataka,1020,ncrb_2014_15_stateut_xlsx
+2015,Karnataka,1447,ncrb_2014_15_stateut_xlsx
+2016,Karnataka,1101,dataful_csv
+2017,Karnataka,3174,dataful_csv
+2018,Karnataka,5839,dataful_csv
+2019,Karnataka,12020,dataful_csv
+2020,Karnataka,10741,dataful_csv
+2021,Karnataka,8136,dataful_csv
+2022,Karnataka,12556,dataful_csv
+2023,Karnataka,21889,dataful_csv
+2024,Karnataka,21993,a12_2024_xlsx
+2003,Kerala,1,dataful_csv
+2004,Kerala,2,dataful_csv
+2005,Kerala,3,dataful_csv
+2006,Kerala,12,dataful_csv
+2007,Kerala,38,dataful_csv
+2008,Kerala,67,dataful_csv
+2009,Kerala,71,dataful_csv
+2010,Kerala,156,dataful_csv
+2011,Kerala,245,dataful_csv
+2012,Kerala,312,ncrb_2012_xls
+2013,Kerala,383,dataful_csv
+2014,Kerala,450,ncrb_2014_15_stateut_xlsx
+2015,Kerala,290,ncrb_2014_15_stateut_xlsx
+2016,Kerala,283,dataful_csv
+2017,Kerala,320,dataful_csv
+2018,Kerala,340,dataful_csv
+2019,Kerala,307,dataful_csv
+2020,Kerala,426,dataful_csv
+2021,Kerala,626,dataful_csv
+2022,Kerala,773,dataful_csv
+2023,Kerala,3295,dataful_csv
+2024,Kerala,2962,a12_2024_xlsx
+2020,Ladakh,1,dataful_csv
+2021,Ladakh,5,dataful_csv
+2022,Ladakh,3,dataful_csv
+2023,Ladakh,1,dataful_csv
+2024,Ladakh,1,a12_2024_xlsx
+2003,Lakshadweep,0,dataful_csv
+2004,Lakshadweep,0,dataful_csv
+2005,Lakshadweep,0,dataful_csv
+2006,Lakshadweep,0,dataful_csv
+2007,Lakshadweep,0,dataful_csv
+2008,Lakshadweep,0,dataful_csv
+2009,Lakshadweep,0,dataful_csv
+2010,Lakshadweep,0,dataful_csv
+2011,Lakshadweep,0,dataful_csv
+2012,Lakshadweep,0,ncrb_2012_xls
+2013,Lakshadweep,0,dataful_csv
+2014,Lakshadweep,1,ncrb_2014_15_stateut_xlsx
+2015,Lakshadweep,0,ncrb_2014_15_stateut_xlsx
+2016,Lakshadweep,0,dataful_csv
+2017,Lakshadweep,0,dataful_csv
+2018,Lakshadweep,4,dataful_csv
+2019,Lakshadweep,4,dataful_csv
+2020,Lakshadweep,3,dataful_csv
+2021,Lakshadweep,1,dataful_csv
+2022,Lakshadweep,1,dataful_csv
+2023,Lakshadweep,1,dataful_csv
+2024,Lakshadweep,0,a12_2024_xlsx
+2003,Madhya Pradesh,0,dataful_csv
+2004,Madhya Pradesh,0,dataful_csv
+2005,Madhya Pradesh,0,dataful_csv
+2006,Madhya Pradesh,131,dataful_csv
+2007,Madhya Pradesh,164,dataful_csv
+2008,Madhya Pradesh,11,dataful_csv
+2009,Madhya Pradesh,17,dataful_csv
+2010,Madhya Pradesh,35,dataful_csv
+2011,Madhya Pradesh,103,dataful_csv
+2012,Madhya Pradesh,197,ncrb_2012_xls
+2013,Madhya Pradesh,342,dataful_csv
+2014,Madhya Pradesh,289,ncrb_2014_15_stateut_xlsx
+2015,Madhya Pradesh,231,ncrb_2014_15_stateut_xlsx
+2016,Madhya Pradesh,258,dataful_csv
+2017,Madhya Pradesh,490,dataful_csv
+2018,Madhya Pradesh,740,dataful_csv
+2019,Madhya Pradesh,602,dataful_csv
+2020,Madhya Pradesh,699,dataful_csv
+2021,Madhya Pradesh,589,dataful_csv
+2022,Madhya Pradesh,826,dataful_csv
+2023,Madhya Pradesh,685,dataful_csv
+2024,Madhya Pradesh,1081,a12_2024_xlsx
+2003,Maharashtra,17,dataful_csv
+2004,Maharashtra,21,dataful_csv
+2005,Maharashtra,27,dataful_csv
+2006,Maharashtra,39,dataful_csv
+2007,Maharashtra,50,dataful_csv
+2008,Maharashtra,39,dataful_csv
+2009,Maharashtra,161,dataful_csv
+2010,Maharashtra,246,dataful_csv
+2011,Maharashtra,393,dataful_csv
+2012,Maharashtra,561,ncrb_2012_xls
+2013,Maharashtra,907,dataful_csv
+2014,Maharashtra,1879,ncrb_2014_15_stateut_xlsx
+2015,Maharashtra,2195,ncrb_2014_15_stateut_xlsx
+2016,Maharashtra,2380,dataful_csv
+2017,Maharashtra,3604,dataful_csv
+2018,Maharashtra,3511,dataful_csv
+2019,Maharashtra,4967,dataful_csv
+2020,Maharashtra,5496,dataful_csv
+2021,Maharashtra,5562,dataful_csv
+2022,Maharashtra,8249,dataful_csv
+2023,Maharashtra,8103,dataful_csv
+2024,Maharashtra,9922,a12_2024_xlsx
+2003,Manipur,0,dataful_csv
+2004,Manipur,0,dataful_csv
+2005,Manipur,0,dataful_csv
+2006,Manipur,0,dataful_csv
+2007,Manipur,0,dataful_csv
+2008,Manipur,0,dataful_csv
+2009,Manipur,1,dataful_csv
+2010,Manipur,0,dataful_csv
+2011,Manipur,0,dataful_csv
+2012,Manipur,0,ncrb_2012_xls
+2013,Manipur,1,dataful_csv
+2014,Manipur,13,ncrb_2014_15_stateut_xlsx
+2015,Manipur,6,ncrb_2014_15_stateut_xlsx
+2016,Manipur,11,dataful_csv
+2017,Manipur,74,dataful_csv
+2018,Manipur,29,dataful_csv
+2019,Manipur,4,dataful_csv
+2020,Manipur,79,dataful_csv
+2021,Manipur,67,dataful_csv
+2022,Manipur,18,dataful_csv
+2023,Manipur,3,dataful_csv
+2024,Manipur,5,a12_2024_xlsx
+2003,Meghalaya,0,dataful_csv
+2004,Meghalaya,0,dataful_csv
+2005,Meghalaya,0,dataful_csv
+2006,Meghalaya,2,dataful_csv
+2007,Meghalaya,0,dataful_csv
+2008,Meghalaya,0,dataful_csv
+2009,Meghalaya,0,dataful_csv
+2010,Meghalaya,0,dataful_csv
+2011,Meghalaya,6,dataful_csv
+2012,Meghalaya,6,ncrb_2012_xls
+2013,Meghalaya,17,dataful_csv
+2014,Meghalaya,60,ncrb_2014_15_stateut_xlsx
+2015,Meghalaya,56,ncrb_2014_15_stateut_xlsx
+2016,Meghalaya,39,dataful_csv
+2017,Meghalaya,39,dataful_csv
+2018,Meghalaya,74,dataful_csv
+2019,Meghalaya,89,dataful_csv
+2020,Meghalaya,142,dataful_csv
+2021,Meghalaya,107,dataful_csv
+2022,Meghalaya,75,dataful_csv
+2023,Meghalaya,64,dataful_csv
+2024,Meghalaya,97,a12_2024_xlsx
+2003,Mizoram,0,dataful_csv
+2004,Mizoram,0,dataful_csv
+2005,Mizoram,0,dataful_csv
+2006,Mizoram,0,dataful_csv
+2007,Mizoram,0,dataful_csv
+2008,Mizoram,0,dataful_csv
+2009,Mizoram,0,dataful_csv
+2010,Mizoram,2,dataful_csv
+2011,Mizoram,3,dataful_csv
+2012,Mizoram,0,ncrb_2012_xls
+2013,Mizoram,0,dataful_csv
+2014,Mizoram,22,ncrb_2014_15_stateut_xlsx
+2015,Mizoram,8,ncrb_2014_15_stateut_xlsx
+2016,Mizoram,1,dataful_csv
+2017,Mizoram,10,dataful_csv
+2018,Mizoram,6,dataful_csv
+2019,Mizoram,8,dataful_csv
+2020,Mizoram,13,dataful_csv
+2021,Mizoram,30,dataful_csv
+2022,Mizoram,1,dataful_csv
+2023,Mizoram,31,dataful_csv
+2024,Mizoram,50,a12_2024_xlsx
+2003,Nagaland,0,dataful_csv
+2004,Nagaland,0,dataful_csv
+2005,Nagaland,0,dataful_csv
+2006,Nagaland,0,dataful_csv
+2007,Nagaland,0,dataful_csv
+2008,Nagaland,0,dataful_csv
+2009,Nagaland,0,dataful_csv
+2010,Nagaland,0,dataful_csv
+2011,Nagaland,0,dataful_csv
+2012,Nagaland,0,ncrb_2012_xls
+2013,Nagaland,0,dataful_csv
+2014,Nagaland,0,ncrb_2014_15_stateut_xlsx
+2015,Nagaland,0,ncrb_2014_15_stateut_xlsx
+2016,Nagaland,2,dataful_csv
+2017,Nagaland,0,dataful_csv
+2018,Nagaland,2,dataful_csv
+2019,Nagaland,2,dataful_csv
+2020,Nagaland,8,dataful_csv
+2021,Nagaland,8,dataful_csv
+2022,Nagaland,4,dataful_csv
+2023,Nagaland,2,dataful_csv
+2024,Nagaland,14,a12_2024_xlsx
+2003,Odisha,5,dataful_csv
+2004,Odisha,1,dataful_csv
+2005,Odisha,6,dataful_csv
+2006,Odisha,12,dataful_csv
+2007,Odisha,2,dataful_csv
+2008,Odisha,15,dataful_csv
+2009,Odisha,13,dataful_csv
+2010,Odisha,12,dataful_csv
+2011,Odisha,12,dataful_csv
+2012,Odisha,27,ncrb_2012_xls
+2013,Odisha,104,dataful_csv
+2014,Odisha,124,ncrb_2014_15_stateut_xlsx
+2015,Odisha,386,ncrb_2014_15_stateut_xlsx
+2016,Odisha,317,dataful_csv
+2017,Odisha,824,dataful_csv
+2018,Odisha,843,dataful_csv
+2019,Odisha,1485,dataful_csv
+2020,Odisha,1931,dataful_csv
+2021,Odisha,2037,dataful_csv
+2022,Odisha,1983,dataful_csv
+2023,Odisha,2348,dataful_csv
+2024,Odisha,2501,a12_2024_xlsx
+2003,Puducherry,0,dataful_csv
+2004,Puducherry,0,dataful_csv
+2005,Puducherry,0,dataful_csv
+2006,Puducherry,0,dataful_csv
+2007,Puducherry,0,dataful_csv
+2008,Puducherry,1,dataful_csv
+2009,Puducherry,0,dataful_csv
+2010,Puducherry,0,dataful_csv
+2011,Puducherry,2,dataful_csv
+2012,Puducherry,4,ncrb_2012_xls
+2013,Puducherry,5,dataful_csv
+2014,Puducherry,1,ncrb_2014_15_stateut_xlsx
+2015,Puducherry,0,ncrb_2014_15_stateut_xlsx
+2016,Puducherry,2,dataful_csv
+2017,Puducherry,5,dataful_csv
+2018,Puducherry,14,dataful_csv
+2019,Puducherry,4,dataful_csv
+2020,Puducherry,10,dataful_csv
+2021,Puducherry,0,dataful_csv
+2022,Puducherry,64,dataful_csv
+2023,Puducherry,147,dataful_csv
+2024,Puducherry,142,a12_2024_xlsx
+2003,Punjab,63,dataful_csv
+2004,Punjab,6,dataful_csv
+2005,Punjab,50,dataful_csv
+2006,Punjab,26,dataful_csv
+2007,Punjab,49,dataful_csv
+2008,Punjab,47,dataful_csv
+2009,Punjab,56,dataful_csv
+2010,Punjab,68,dataful_csv
+2011,Punjab,79,dataful_csv
+2012,Punjab,78,ncrb_2012_xls
+2013,Punjab,156,dataful_csv
+2014,Punjab,226,ncrb_2014_15_stateut_xlsx
+2015,Punjab,149,ncrb_2014_15_stateut_xlsx
+2016,Punjab,102,dataful_csv
+2017,Punjab,176,dataful_csv
+2018,Punjab,239,dataful_csv
+2019,Punjab,243,dataful_csv
+2020,Punjab,378,dataful_csv
+2021,Punjab,551,dataful_csv
+2022,Punjab,697,dataful_csv
+2023,Punjab,511,dataful_csv
+2024,Punjab,888,a12_2024_xlsx
+2003,Rajasthan,0,dataful_csv
+2004,Rajasthan,0,dataful_csv
+2005,Rajasthan,18,dataful_csv
+2006,Rajasthan,4,dataful_csv
+2007,Rajasthan,16,dataful_csv
+2008,Rajasthan,4,dataful_csv
+2009,Rajasthan,28,dataful_csv
+2010,Rajasthan,55,dataful_csv
+2011,Rajasthan,146,dataful_csv
+2012,Rajasthan,154,ncrb_2012_xls
+2013,Rajasthan,297,dataful_csv
+2014,Rajasthan,697,ncrb_2014_15_stateut_xlsx
+2015,Rajasthan,949,ncrb_2014_15_stateut_xlsx
+2016,Rajasthan,941,dataful_csv
+2017,Rajasthan,1304,dataful_csv
+2018,Rajasthan,1104,dataful_csv
+2019,Rajasthan,1762,dataful_csv
+2020,Rajasthan,1354,dataful_csv
+2021,Rajasthan,1504,dataful_csv
+2022,Rajasthan,1833,dataful_csv
+2023,Rajasthan,2435,dataful_csv
+2024,Rajasthan,1527,a12_2024_xlsx
+2003,Sikkim,0,dataful_csv
+2004,Sikkim,0,dataful_csv
+2005,Sikkim,0,dataful_csv
+2006,Sikkim,0,dataful_csv
+2007,Sikkim,0,dataful_csv
+2008,Sikkim,0,dataful_csv
+2009,Sikkim,0,dataful_csv
+2010,Sikkim,0,dataful_csv
+2011,Sikkim,4,dataful_csv
+2012,Sikkim,0,ncrb_2012_xls
+2013,Sikkim,0,dataful_csv
+2014,Sikkim,4,ncrb_2014_15_stateut_xlsx
+2015,Sikkim,1,ncrb_2014_15_stateut_xlsx
+2016,Sikkim,1,dataful_csv
+2017,Sikkim,1,dataful_csv
+2018,Sikkim,1,dataful_csv
+2019,Sikkim,2,dataful_csv
+2020,Sikkim,0,dataful_csv
+2021,Sikkim,0,dataful_csv
+2022,Sikkim,26,dataful_csv
+2023,Sikkim,12,dataful_csv
+2024,Sikkim,15,a12_2024_xlsx
+2003,Tamil Nadu,10,dataful_csv
+2004,Tamil Nadu,50,dataful_csv
+2005,Tamil Nadu,22,dataful_csv
+2006,Tamil Nadu,8,dataful_csv
+2007,Tamil Nadu,15,dataful_csv
+2008,Tamil Nadu,25,dataful_csv
+2009,Tamil Nadu,37,dataful_csv
+2010,Tamil Nadu,77,dataful_csv
+2011,Tamil Nadu,45,dataful_csv
+2012,Tamil Nadu,41,ncrb_2012_xls
+2013,Tamil Nadu,90,dataful_csv
+2014,Tamil Nadu,172,ncrb_2014_15_stateut_xlsx
+2015,Tamil Nadu,142,ncrb_2014_15_stateut_xlsx
+2016,Tamil Nadu,144,dataful_csv
+2017,Tamil Nadu,228,dataful_csv
+2018,Tamil Nadu,295,dataful_csv
+2019,Tamil Nadu,385,dataful_csv
+2020,Tamil Nadu,782,dataful_csv
+2021,Tamil Nadu,1076,dataful_csv
+2022,Tamil Nadu,2082,dataful_csv
+2023,Tamil Nadu,4121,dataful_csv
+2024,Tamil Nadu,5793,a12_2024_xlsx
+2014,Telangana,703,ncrb_2014_15_stateut_xlsx
+2015,Telangana,687,ncrb_2014_15_stateut_xlsx
+2016,Telangana,593,dataful_csv
+2017,Telangana,1209,dataful_csv
+2018,Telangana,1205,dataful_csv
+2019,Telangana,2691,dataful_csv
+2020,Telangana,5024,dataful_csv
+2021,Telangana,10303,dataful_csv
+2022,Telangana,15297,dataful_csv
+2023,Telangana,18236,dataful_csv
+2024,Telangana,27230,a12_2024_xlsx
+2003,Tripura,0,dataful_csv
+2004,Tripura,0,dataful_csv
+2005,Tripura,0,dataful_csv
+2006,Tripura,0,dataful_csv
+2007,Tripura,0,dataful_csv
+2008,Tripura,0,dataful_csv
+2009,Tripura,0,dataful_csv
+2010,Tripura,0,dataful_csv
+2011,Tripura,0,dataful_csv
+2012,Tripura,14,ncrb_2012_xls
+2013,Tripura,14,dataful_csv
+2014,Tripura,5,ncrb_2014_15_stateut_xlsx
+2015,Tripura,13,ncrb_2014_15_stateut_xlsx
+2016,Tripura,8,dataful_csv
+2017,Tripura,7,dataful_csv
+2018,Tripura,20,dataful_csv
+2019,Tripura,20,dataful_csv
+2020,Tripura,34,dataful_csv
+2021,Tripura,24,dataful_csv
+2022,Tripura,30,dataful_csv
+2023,Tripura,36,dataful_csv
+2024,Tripura,33,a12_2024_xlsx
+2003,Uttar Pradesh,4,dataful_csv
+2004,Uttar Pradesh,5,dataful_csv
+2005,Uttar Pradesh,4,dataful_csv
+2006,Uttar Pradesh,0,dataful_csv
+2007,Uttar Pradesh,5,dataful_csv
+2008,Uttar Pradesh,2,dataful_csv
+2009,Uttar Pradesh,17,dataful_csv
+2010,Uttar Pradesh,41,dataful_csv
+2011,Uttar Pradesh,114,dataful_csv
+2012,Uttar Pradesh,249,ncrb_2012_xls
+2013,Uttar Pradesh,682,dataful_csv
+2014,Uttar Pradesh,1737,ncrb_2014_15_stateut_xlsx
+2015,Uttar Pradesh,2208,ncrb_2014_15_stateut_xlsx
+2016,Uttar Pradesh,2639,dataful_csv
+2017,Uttar Pradesh,4971,dataful_csv
+2018,Uttar Pradesh,6280,dataful_csv
+2019,Uttar Pradesh,11416,dataful_csv
+2020,Uttar Pradesh,11097,dataful_csv
+2021,Uttar Pradesh,8829,dataful_csv
+2022,Uttar Pradesh,10117,dataful_csv
+2023,Uttar Pradesh,10794,dataful_csv
+2024,Uttar Pradesh,11073,a12_2024_xlsx
+2003,Uttarakhand,3,dataful_csv
+2004,Uttarakhand,0,dataful_csv
+2005,Uttarakhand,0,dataful_csv
+2006,Uttarakhand,3,dataful_csv
+2007,Uttarakhand,1,dataful_csv
+2008,Uttarakhand,2,dataful_csv
+2009,Uttarakhand,7,dataful_csv
+2010,Uttarakhand,11,dataful_csv
+2011,Uttarakhand,6,dataful_csv
+2012,Uttarakhand,4,ncrb_2012_xls
+2013,Uttarakhand,27,dataful_csv
+2014,Uttarakhand,42,ncrb_2014_15_stateut_xlsx
+2015,Uttarakhand,48,ncrb_2014_15_stateut_xlsx
+2016,Uttarakhand,62,dataful_csv
+2017,Uttarakhand,124,dataful_csv
+2018,Uttarakhand,171,dataful_csv
+2019,Uttarakhand,100,dataful_csv
+2020,Uttarakhand,243,dataful_csv
+2021,Uttarakhand,718,dataful_csv
+2022,Uttarakhand,559,dataful_csv
+2023,Uttarakhand,494,dataful_csv
+2024,Uttarakhand,543,a12_2024_xlsx
+2003,West Bengal,0,dataful_csv
+2004,West Bengal,0,dataful_csv
+2005,West Bengal,0,dataful_csv
+2006,West Bengal,9,dataful_csv
+2007,West Bengal,4,dataful_csv
+2008,West Bengal,2,dataful_csv
+2009,West Bengal,23,dataful_csv
+2010,West Bengal,60,dataful_csv
+2011,West Bengal,57,dataful_csv
+2012,West Bengal,309,ncrb_2012_xls
+2013,West Bengal,342,dataful_csv
+2014,West Bengal,355,ncrb_2014_15_stateut_xlsx
+2015,West Bengal,398,ncrb_2014_15_stateut_xlsx
+2016,West Bengal,478,dataful_csv
+2017,West Bengal,568,dataful_csv
+2018,West Bengal,335,dataful_csv
+2019,West Bengal,335,dataful_csv
+2020,West Bengal,712,dataful_csv
+2021,West Bengal,513,dataful_csv
+2022,West Bengal,401,dataful_csv
+2023,West Bengal,309,dataful_csv
+2024,West Bengal,282,a12_2024_xlsx

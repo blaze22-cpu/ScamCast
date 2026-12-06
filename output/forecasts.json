@@ -1,0 +1,779 @@
+[
+    {
+        "location": "All India",
+        "year": 2025,
+        "forecast": 131660,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "All India",
+        "year": 2026,
+        "forecast": 157495,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "All India",
+        "year": 2027,
+        "forecast": 178540,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "Andaman and Nicobar Islands",
+        "year": 2025,
+        "forecast": 28,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Andaman and Nicobar Islands",
+        "year": 2026,
+        "forecast": 28,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Andaman and Nicobar Islands",
+        "year": 2027,
+        "forecast": 28,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Andhra Pradesh",
+        "year": 2025,
+        "forecast": 2528,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Andhra Pradesh",
+        "year": 2026,
+        "forecast": 2528,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Andhra Pradesh",
+        "year": 2027,
+        "forecast": 2528,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Arunachal Pradesh",
+        "year": 2025,
+        "forecast": 78,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Arunachal Pradesh",
+        "year": 2026,
+        "forecast": 78,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Arunachal Pradesh",
+        "year": 2027,
+        "forecast": 78,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Assam",
+        "year": 2025,
+        "forecast": 408,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Assam",
+        "year": 2026,
+        "forecast": 408,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Assam",
+        "year": 2027,
+        "forecast": 408,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Bihar",
+        "year": 2025,
+        "forecast": 9683,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "Bihar",
+        "year": 2026,
+        "forecast": 12968,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "Bihar",
+        "year": 2027,
+        "forecast": 15910,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "Chandigarh",
+        "year": 2025,
+        "forecast": 116,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Chandigarh",
+        "year": 2026,
+        "forecast": 116,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Chandigarh",
+        "year": 2027,
+        "forecast": 116,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Chhattisgarh",
+        "year": 2025,
+        "forecast": 900,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "Chhattisgarh",
+        "year": 2026,
+        "forecast": 1117,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "Chhattisgarh",
+        "year": 2027,
+        "forecast": 1300,
+        "selected_model": "Damped Drift (phi=0.7)",
+        "damping_factor": 0.7
+    },
+    {
+        "location": "Dadra and Nagar Haveli",
+        "year": 2025,
+        "forecast": 0,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Dadra and Nagar Haveli",
+        "year": 2026,
+        "forecast": 0,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Dadra and Nagar Haveli",
+        "year": 2027,
+        "forecast": 0,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Daman and Diu",
+        "year": 2025,
+        "forecast": 3,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Daman and Diu",
+        "year": 2026,
+        "forecast": 3,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Daman and Diu",
+        "year": 2027,
+        "forecast": 3,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Delhi",
+        "year": 2025,
+        "forecast": 404,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Delhi",
+        "year": 2026,
+        "forecast": 404,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Delhi",
+        "year": 2027,
+        "forecast": 404,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Goa",
+        "year": 2025,
+        "forecast": 77,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Goa",
+        "year": 2026,
+        "forecast": 77,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Goa",
+        "year": 2027,
+        "forecast": 77,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Gujarat",
+        "year": 2025,
+        "forecast": 1592,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Gujarat",
+        "year": 2026,
+        "forecast": 1592,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Gujarat",
+        "year": 2027,
+        "forecast": 1592,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Haryana",
+        "year": 2025,
+        "forecast": 1815,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Haryana",
+        "year": 2026,
+        "forecast": 1815,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Haryana",
+        "year": 2027,
+        "forecast": 1815,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Himachal Pradesh",
+        "year": 2025,
+        "forecast": 148,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Himachal Pradesh",
+        "year": 2026,
+        "forecast": 148,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Himachal Pradesh",
+        "year": 2027,
+        "forecast": 148,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Jammu and Kashmir",
+        "year": 2025,
+        "forecast": 114,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Jammu and Kashmir",
+        "year": 2026,
+        "forecast": 114,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Jammu and Kashmir",
+        "year": 2027,
+        "forecast": 114,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Jharkhand",
+        "year": 2025,
+        "forecast": 1423,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Jharkhand",
+        "year": 2026,
+        "forecast": 1423,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Jharkhand",
+        "year": 2027,
+        "forecast": 1423,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Karnataka",
+        "year": 2025,
+        "forecast": 21993,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Karnataka",
+        "year": 2026,
+        "forecast": 21993,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Karnataka",
+        "year": 2027,
+        "forecast": 21993,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Kerala",
+        "year": 2025,
+        "forecast": 2962,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Kerala",
+        "year": 2026,
+        "forecast": 2962,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Kerala",
+        "year": 2027,
+        "forecast": 2962,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Lakshadweep",
+        "year": 2025,
+        "forecast": 0,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Lakshadweep",
+        "year": 2026,
+        "forecast": 0,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Lakshadweep",
+        "year": 2027,
+        "forecast": 0,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Madhya Pradesh",
+        "year": 2025,
+        "forecast": 1081,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Madhya Pradesh",
+        "year": 2026,
+        "forecast": 1081,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Madhya Pradesh",
+        "year": 2027,
+        "forecast": 1081,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Maharashtra",
+        "year": 2025,
+        "forecast": 9922,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Maharashtra",
+        "year": 2026,
+        "forecast": 9922,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Maharashtra",
+        "year": 2027,
+        "forecast": 9922,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Manipur",
+        "year": 2025,
+        "forecast": 5,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Manipur",
+        "year": 2026,
+        "forecast": 5,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Manipur",
+        "year": 2027,
+        "forecast": 5,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Meghalaya",
+        "year": 2025,
+        "forecast": 97,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Meghalaya",
+        "year": 2026,
+        "forecast": 97,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Meghalaya",
+        "year": 2027,
+        "forecast": 97,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Mizoram",
+        "year": 2025,
+        "forecast": 50,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Mizoram",
+        "year": 2026,
+        "forecast": 50,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Mizoram",
+        "year": 2027,
+        "forecast": 50,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Nagaland",
+        "year": 2025,
+        "forecast": 14,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Nagaland",
+        "year": 2026,
+        "forecast": 14,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Nagaland",
+        "year": 2027,
+        "forecast": 14,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Odisha",
+        "year": 2025,
+        "forecast": 2501,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Odisha",
+        "year": 2026,
+        "forecast": 2501,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Odisha",
+        "year": 2027,
+        "forecast": 2501,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Puducherry",
+        "year": 2025,
+        "forecast": 142,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Puducherry",
+        "year": 2026,
+        "forecast": 142,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Puducherry",
+        "year": 2027,
+        "forecast": 142,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Punjab",
+        "year": 2025,
+        "forecast": 1007,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Punjab",
+        "year": 2026,
+        "forecast": 1141,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Punjab",
+        "year": 2027,
+        "forecast": 1294,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Rajasthan",
+        "year": 2025,
+        "forecast": 1527,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Rajasthan",
+        "year": 2026,
+        "forecast": 1527,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Rajasthan",
+        "year": 2027,
+        "forecast": 1527,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Sikkim",
+        "year": 2025,
+        "forecast": 15,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Sikkim",
+        "year": 2026,
+        "forecast": 15,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Sikkim",
+        "year": 2027,
+        "forecast": 15,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Tamil Nadu",
+        "year": 2025,
+        "forecast": 7808,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Tamil Nadu",
+        "year": 2026,
+        "forecast": 10523,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Tamil Nadu",
+        "year": 2027,
+        "forecast": 14182,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Telangana",
+        "year": 2025,
+        "forecast": 39247,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Telangana",
+        "year": 2026,
+        "forecast": 56566,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Telangana",
+        "year": 2027,
+        "forecast": 81528,
+        "selected_model": "Log-Drift",
+        "damping_factor": null
+    },
+    {
+        "location": "Tripura",
+        "year": 2025,
+        "forecast": 33,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Tripura",
+        "year": 2026,
+        "forecast": 33,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Tripura",
+        "year": 2027,
+        "forecast": 33,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Uttar Pradesh",
+        "year": 2025,
+        "forecast": 11073,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Uttar Pradesh",
+        "year": 2026,
+        "forecast": 11073,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Uttar Pradesh",
+        "year": 2027,
+        "forecast": 11073,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Uttarakhand",
+        "year": 2025,
+        "forecast": 543,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Uttarakhand",
+        "year": 2026,
+        "forecast": 543,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "Uttarakhand",
+        "year": 2027,
+        "forecast": 543,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "West Bengal",
+        "year": 2025,
+        "forecast": 282,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "West Bengal",
+        "year": 2026,
+        "forecast": 282,
+        "selected_model": "Naive",
+        "damping_factor": null
+    },
+    {
+        "location": "West Bengal",
+        "year": 2027,
+        "forecast": 282,
+        "selected_model": "Naive",
+        "damping_factor": null
+    }
+]
